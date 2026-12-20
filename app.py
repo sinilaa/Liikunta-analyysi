@@ -5,6 +5,9 @@ import matplotlib.pyplot as plt
 import folium
 from streamlit_folium import st_folium
 
+ACC_URL = "https://raw.githubusercontent.com/sinilaa/Liikunta-analyysi/refs/heads/main/Linear%20Acceleration.csv"
+GPS_URL = "https://raw.githubusercontent.com/sinilaa/Liikunta-analyysi/refs/heads/main/Location.csv"
+
 st.title("Liikunta-analyysi")
 
 # Luetaan mittausdata
