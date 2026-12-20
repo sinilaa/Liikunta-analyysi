@@ -1,4 +1,4 @@
-# Liikunta-analyysi
+# Liikunta-analyysi / Movement Analysis
 
 ## Description
 
